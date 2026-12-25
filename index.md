@@ -72,12 +72,9 @@ Matz葉がにロボコンとは、スモウルビーや軽量Rubyを活用した
 [https://mrubyc.gfd-dennou.org/smt/](https://mrubyc.gfd-dennou.org/smt/){:.btn .btn-info target="_blank" rel="noopener"}
 
 ### 資料
-
-- [かにロボ【2025】組み立てマニュアル(2025-08-06版)]({{ '/pdf/KANIROBOT_kumitate-2025_20250806.pdf' | relative_url }})
-- [かにロボ【2024】組み立てマニュアル(2025-07-17版)]({{ '/pdf/KANIROBOT_kumitate-2024_20250717.pdf' | relative_url }})
-- [かにロボプログラミングガイド(2025-09-25版)]({{ '/pdf/KANIROBOT_pg_guide-2025_20250925.pdf' | relative_url }})
-- [かにロボプログラミングガイド（外部サイト）](https://github.com/gfd-dennou-club/smt-gui/wiki/SmT-user-kanirobo1)
-- [かにロボプログラミングツールの使い方(2025-09-25版)]({{ '/pdf/KANIROBOT_pg_tool-2025_20250925.pdf' | relative_url }})
+- [かにロボ 組み立てマニュアル(2026-12-24版)]({{ '/pdf/KANIROBOT_kumitate-2026_20261224-2.pdf' | relative_url }})
+- [かにロボ プログラミングガイド(2026-12-24版)]({{ '/pdf/KANIROBOT_pg_guide-2026_20261224-2.pdf' | relative_url }})
+- [かにロボ PC セットアップ(2026-12-21版)]({{ '/pdf/KANIROBOT_pc_setup-2026_20261221.pdf' | relative_url }})
 
 ## スポンサー
 
